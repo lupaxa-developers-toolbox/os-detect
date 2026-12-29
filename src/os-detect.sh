@@ -9,7 +9,7 @@ if [[ "${OS_DETECT_LOADED-}" == "1" ]]; then
     return 0
 fi
 
-OS_DETECT_VERSION="0.0.0"
+OS_DETECT_VERSION="0.1.0-rc1"
 
 get_version()
 {
